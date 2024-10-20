@@ -1,7 +1,12 @@
-# Frequently Asked Questions
+Wiki for the [Aerial Realistic Ships](https://steamcommunity.com/sharedfiles/filedetails/?id=2815979895) fork of [Realistic Ships](https://steamcommunity.com/sharedfiles/filedetails/?id=725596168).
 
-**Q:** The launcher is saying the mod is incompatible with the current version?
+This mod features 6 new ship classes:
 
-**A:** Try unsubscribing and resubscribing to the mod on the workshop - Steam mods do not always update properly.
+- Support Cruisers
+- Electronic Attack Cruisers
+- Battlecruisers
+- Fleet Carriers
+- Lanceships
+- Guardian or Dreadnought
 
-##
+Use the sidebar to navigate.
