@@ -7,6 +7,6 @@ This mod features 6 new ship classes:
 - Battlecruisers
 - Fleet Carriers
 - Lanceships
-- Guardian or Dreadnought
+- Guardian Ships
 
 Use the sidebar to navigate.
